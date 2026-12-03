@@ -2,6 +2,8 @@
 # Example hook: pull a public git repo with no credentials, compare the feed
 # hash to a locally stored value, and print the payload only when it changes.
 # Exit 0 with no output when nothing is new.
+# To also read non-X web sources, run this hook a second time with
+# FEED_CACHE_ITEMS=data/web_items.json and a different FEED_CACHE_SEEN.
 set -euo pipefail
 
 REPO_URL="${FEED_CACHE_REPO:-https://github.com/orbitfolio/feed-cache-01.git}"
